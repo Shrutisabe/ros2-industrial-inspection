@@ -1,0 +1,26 @@
+[0.699s] Invoking command in '/home/dell/industrial_inspection_ws/src/industrial_inspection_pkg': PYTHONPATH=/home/dell/industrial_inspection_ws/build/industrial_inspection_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/dell/industrial_inspection_ws/install/industrial_inspection_pkg/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/industrial_inspection_pkg build --build-base /home/dell/industrial_inspection_ws/build/industrial_inspection_pkg/build install --record /home/dell/industrial_inspection_ws/build/industrial_inspection_pkg/install.log --install-scripts $base/lib/industrial_inspection_pkg --single-version-externally-managed install_data
+[0.992s] running egg_info
+[1.020s] writing ../../build/industrial_inspection_pkg/industrial_inspection_pkg.egg-info/PKG-INFO
+[1.020s] writing dependency_links to ../../build/industrial_inspection_pkg/industrial_inspection_pkg.egg-info/dependency_links.txt
+[1.021s] writing entry points to ../../build/industrial_inspection_pkg/industrial_inspection_pkg.egg-info/entry_points.txt
+[1.021s] writing requirements to ../../build/industrial_inspection_pkg/industrial_inspection_pkg.egg-info/requires.txt
+[1.021s] writing top-level names to ../../build/industrial_inspection_pkg/industrial_inspection_pkg.egg-info/top_level.txt
+[1.071s] reading manifest file '../../build/industrial_inspection_pkg/industrial_inspection_pkg.egg-info/SOURCES.txt'
+[1.072s] writing manifest file '../../build/industrial_inspection_pkg/industrial_inspection_pkg.egg-info/SOURCES.txt'
+[1.073s] running build
+[1.073s] running build_py
+[1.074s] copying industrial_inspection_pkg/defect_detection.py -> /home/dell/industrial_inspection_ws/build/industrial_inspection_pkg/build/lib/industrial_inspection_pkg
+[1.075s] running install
+[1.084s] running install_lib
+[1.106s] copying /home/dell/industrial_inspection_ws/build/industrial_inspection_pkg/build/lib/industrial_inspection_pkg/defect_detection.py -> /home/dell/industrial_inspection_ws/install/industrial_inspection_pkg/lib/python3.12/site-packages/industrial_inspection_pkg
+[1.107s] byte-compiling /home/dell/industrial_inspection_ws/install/industrial_inspection_pkg/lib/python3.12/site-packages/industrial_inspection_pkg/defect_detection.py to defect_detection.cpython-312.pyc
+[1.108s] running install_data
+[1.108s] running install_egg_info
+[1.127s] removing '/home/dell/industrial_inspection_ws/install/industrial_inspection_pkg/lib/python3.12/site-packages/industrial_inspection_pkg-0.0.0-py3.12.egg-info' (and everything under it)
+[1.127s] Copying ../../build/industrial_inspection_pkg/industrial_inspection_pkg.egg-info to /home/dell/industrial_inspection_ws/install/industrial_inspection_pkg/lib/python3.12/site-packages/industrial_inspection_pkg-0.0.0-py3.12.egg-info
+[1.129s] running install_scripts
+[1.248s] Installing camera_publisher script to /home/dell/industrial_inspection_ws/install/industrial_inspection_pkg/lib/industrial_inspection_pkg
+[1.248s] Installing defect_detection script to /home/dell/industrial_inspection_ws/install/industrial_inspection_pkg/lib/industrial_inspection_pkg
+[1.248s] Installing image_processing script to /home/dell/industrial_inspection_ws/install/industrial_inspection_pkg/lib/industrial_inspection_pkg
+[1.249s] writing list of installed files to '/home/dell/industrial_inspection_ws/build/industrial_inspection_pkg/install.log'
+[1.288s] Invoked command in '/home/dell/industrial_inspection_ws/src/industrial_inspection_pkg' returned '0': PYTHONPATH=/home/dell/industrial_inspection_ws/build/industrial_inspection_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/dell/industrial_inspection_ws/install/industrial_inspection_pkg/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/industrial_inspection_pkg build --build-base /home/dell/industrial_inspection_ws/build/industrial_inspection_pkg/build install --record /home/dell/industrial_inspection_ws/build/industrial_inspection_pkg/install.log --install-scripts $base/lib/industrial_inspection_pkg --single-version-externally-managed install_data

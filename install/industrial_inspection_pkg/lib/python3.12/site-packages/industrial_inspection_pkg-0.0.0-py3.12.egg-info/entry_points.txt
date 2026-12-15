@@ -1,0 +1,5 @@
+[console_scripts]
+camera_publisher = industrial_inspection_pkg.camera_publisher:main
+defect_detection = industrial_inspection_pkg.defect_detection:main
+image_processing = industrial_inspection_pkg.image_processing:main
+quality_decision = industrial_inspection_pkg.quality_decision:main
